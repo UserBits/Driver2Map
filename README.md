@@ -33,8 +33,7 @@ Note: CUDA 11.3 needed.
 
 1. Clone the Driver2Map project to your local machine and navigate to the project root directory.
 
-git config --global http.proxy http://127.0.0.1:7897
-git config --global https.proxy http://127.0.0.1:7897
+
 ```
 git clone https://github.com/UserBits/Driver2Map.git
 cd Driver2Map
