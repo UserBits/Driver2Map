@@ -1,0 +1,1 @@
+/data2/yp/nuScenes/nuscenes_map_infos_temporal_test.pkl
