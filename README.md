@@ -201,10 +201,6 @@ nuScenes `dataroot`/`prior_map_root` arguments in the `__main__` block to match
 your machine. The generated directory should then be passed to
 `--prior_map_root` (for example `./satmap/prior_map_trainval`).
 
-```
-python preprocess/prior_map_preprocess.py
-```
-
 The script uses the ego pose and map location to crop and rotate each patch,
 so the corresponding nuScenes map assets must be available before execution.
 
@@ -214,10 +210,6 @@ so the corresponding nuScenes map assets must be available before execution.
 implementation reads the four nuScenes SD-map images and writes `sd_map.json`).
 Edit `version`, `out_dir`, the nuScenes `dataroot`, and the four input map image
 paths near the top of the file before running:
-
-```
-python data/make_data.py
-```
 
 The output directory contains one rotated/cropped map image per sample and an
 `sd_map.json` mapping ego-pose tokens to image files. To generate satellite-map
