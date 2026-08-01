@@ -41,9 +41,14 @@ cd Driver2Map
 
 2. Download  [nuScenes dataset](https://www.nuscenes.org/) and put it to `./dataset/` folder
 
-3. Download the [complementary satellite map tiles for nuscenes]() and put it to `./satmap/` folder.
+3. Follow [Generating map inputs](#generating-map-inputs) to generate the
+   complementary satellite/prior map patches for nuScenes. Place the generated
+   files (for example, under `./satmap/prior_map_trainval/`) in the project
+   directory.
 
-4. Download the [complementary SD map tiles for nuscenes]() and put it to `./sdmap/` folder.
+4. In the same [Generating map inputs](#generating-map-inputs) section, run
+   `data/make_data.py` to generate the complementary SD map patches. Place the
+   generated files (for example, under `./sdmap/`) in the project directory.
 
 **The final folder structure**
 ```
