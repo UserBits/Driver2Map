@@ -41,12 +41,18 @@ cd Driver2Map
 
 2. Download  [nuScenes dataset](https://www.nuscenes.org/) and put it to `./dataset/` folder
 
-3. Follow [Generating map inputs](#generating-map-inputs) to generate the
+3. Download the [complementary satellite map tiles for nuscenes](https://drive.google.com/file/d/1fmrGgFLJ5YE0Ki-d5mt1m6BS1sGhqvPb/view?usp=drive_link) and put it to `./satmap/` folder.
+
+4. Download the [complementary SD map tiles for nuscenes](https://drive.google.com/file/d/1JAqYw8WDsc5RVzmzfMNA23boauftm6M6/view?usp=drive_link) and put it to `./sdmap/` folder.
+
+If you want to generate the Sat & SD map tiles by yourself, follow step 5&6.
+
+5. Follow [Generating map inputs](#generating-map-inputs) to generate the
    complementary satellite/prior map patches for nuScenes. Place the generated
    files (for example, under `./satmap/prior_map_trainval/`) in the project
    directory.
 
-4. In the same [Generating map inputs](#generating-map-inputs) section, run
+6. In the same [Generating map inputs](#generating-map-inputs) section, run
    `data/make_data.py` to generate the complementary SD map patches. Place the
    generated files (for example, under `./sdmap/`) in the project directory.
 
@@ -190,7 +196,13 @@ these values, run the same training/evaluation command, and compare the
 resulting metrics for an ablation study. Keep all other settings (checkpoint,
 data split, and random seed) fixed for a fair comparison.
 
-### Generating map inputs
+### Generating map inputs (if you want to do by yourself)
+
+First of all, download the global [Road Map, SD Map, Satellite Map of Boston-Seaport, Singapore-OneNorth, Singapore-Queenstown, and Singapore-HollandVillage of NuScenes](https://drive.google.com/file/d/1Ztu1MuIZy20hyRI5fplDK9TqUnl4UM-5/view?usp=sharing) to `/map_files` directory.
+
+
+Then following the instructions below to generate SD & satellite map tiles.
+
 
 #### Prior/satellite map patches
 
@@ -204,7 +216,7 @@ your machine. The generated directory should then be passed to
 The script uses the ego pose and map location to crop and rotate each patch,
 so the corresponding nuScenes map assets must be available before execution.
 
-#### Per-sample satellite/SD map patches
+#### Per-sample SD map patches
 
 `data/make_data.py` can generate aligned per-sample map patches (the current
 implementation reads the four nuScenes SD-map images and writes `sd_map.json`).
