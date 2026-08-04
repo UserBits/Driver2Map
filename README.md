@@ -252,4 +252,13 @@ Note: replace `[checkpoint file path]` with the checkpoint file path.
 If you found this paper or codebase useful, please cite our paper:
 
 ```
+@misc{yin2026driver2map,
+      title={Driver2Map: Imitating Human Driving for Online High-Definition Map Construction}, 
+      author={Pan Yin and Runtian Xia and Weisong Kuang and Kaiyu Li and Cong Zhao and Xiangyong Cao},
+      year={2026},
+      eprint={2608.01338},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.01338}, 
+}
 ```
