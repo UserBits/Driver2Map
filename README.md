@@ -4,7 +4,7 @@
 
 ## To do
 
-**[[Paper]()]**
+**[[Paper](http://arxiv.org/abs/2608.01338)]**
 
 **Abstract:**
 
