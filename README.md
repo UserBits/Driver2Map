@@ -2,9 +2,8 @@
 
 **Imitating Human Driving for Online High-Definition Map Construction**
 
-## To do
 
-**[[Paper](http://arxiv.org/abs/2608.01338)]**
+**[[Paper](http://arxiv.org/abs/2608.01338)] Accepted by AAAI 2027.**
 
 **Abstract:**
 
